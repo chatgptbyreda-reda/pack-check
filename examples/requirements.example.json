@@ -1,0 +1,43 @@
+{
+  "name": "Northvale University MSc in Imaginary Biology",
+  "checked": "2026-12-17",
+  "sources": [
+    {
+      "id": "guidelines",
+      "url": "https://example.edu/apply",
+      "title": "How to apply",
+      "checked": "2026-12-17"
+    }
+  ],
+  "deadline": {
+    "date": "2027-01-15",
+    "source": "guidelines",
+    "quote": "Applications close on 15 January 2027."
+  },
+  "documents": [
+    {
+      "name": "Curriculum vitae",
+      "required": true,
+      "max_words": 400,
+      "source": "guidelines",
+      "quote": "The CV must not exceed 400 words."
+    },
+    {
+      "name": "Statement of purpose",
+      "required": true,
+      "max_words": 500,
+      "source": "guidelines",
+      "quote": "The statement must not exceed 500 words."
+    },
+    {
+      "name": "Transcript",
+      "required": true,
+      "source": "guidelines",
+      "quote": "A transcript is required."
+    },
+    {
+      "name": "Portfolio",
+      "required": false
+    }
+  ]
+}
